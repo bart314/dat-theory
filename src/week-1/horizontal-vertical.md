@@ -4,7 +4,7 @@ Below, you will find a small documentary on how technological innovations at the
 
 ## Introduction
 
-Below, you will find a small documentary on how technological innovations at the end of the Paleolithic led to a change in metaphysical thought, which in turn induced the shift to farming. In this documentary, we discuss the differences between the cave paintings found at [Lascaux](https://en.wikipedia.org/wiki/Lascaux){target="_blank"} and the T-shaped pillars found at [Göbekli Tepe](https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe){target="_blank"}.
+Below, you will find a small documentary on how technological innovations at the end of the Paleolithic led to a change in metaphysical thought, which in turn induced the shift to farming. In this documentary, we discuss the differences between the cave paintings found at [Lascaux](https://en.wikipedia.org/wiki/Lascaux) and the T-shaped pillars found at [Göbekli Tepe](https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe).
 
 
 <section class="kaltura">

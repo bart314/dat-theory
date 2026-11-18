@@ -16,7 +16,7 @@ Tuma also provided [an elaborate explanation](files/The-Birth-of-Difference.pdf)
 
 ### Ansel Lewis
 
-Even though Ansel did his presentation of the Scientific Revolution, he chose to make an elaboration of Göbekli Tepe. He also [provided a nice and detailed description](https://datminor.nl/media/POV-of-the-builder.pdf){target="_blank"} of the work, how it was made and what relation it had with the subject at hand.
+Even though Ansel did his presentation of the Scientific Revolution, he chose to make an elaboration of Göbekli Tepe. He also [provided a nice and detailed description](https://datminor.nl/media/POV-of-the-builder.pdf) of the work, how it was made and what relation it had with the subject at hand.
 
 <div class="center">
 <audio controls="">
@@ -28,7 +28,7 @@ Listening to this nice song, you can see how changes that took place hundreds of
 
 ### Julia Viadero Malagon
 
-Following her presentation of Göbekli Tepe, Julia made a nice video about the origin of religions and their relation with churches, architecture and people. Apart from the video itself, she wrote [quite an elaborate explanation of the work](https://datminor.nl/media/does-god-exist.pdf){target="_blank"}.
+Following her presentation of Göbekli Tepe, Julia made a nice video about the origin of religions and their relation with churches, architecture and people. Apart from the video itself, she wrote [quite an elaborate explanation of the work](https://datminor.nl/media/does-god-exist.pdf).
 
 <div class="center">
 <video controls="">
@@ -38,7 +38,7 @@ Following her presentation of Göbekli Tepe, Julia made a nice video about the o
 
 ### Emma Vos
 
-Emma gave a new interpretation of Nirvana's *Smells Like Teen Spirit*, using a midi-controller and touchdesigner. Apart from the video that you can see below, she also gave [a thorough description of her ideas and why she thought this would resonate with the subjects of the module](https://datminor.nl/media/emma-vos.pdf){target="_blank"}.
+Emma gave a new interpretation of Nirvana's *Smells Like Teen Spirit*, using a midi-controller and touchdesigner. Apart from the video that you can see below, she also gave [a thorough description of her ideas and why she thought this would resonate with the subjects of the module](https://datminor.nl/media/emma-vos.pdf).
 
 <div class="center">
 <video controls="">

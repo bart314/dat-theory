@@ -1,4 +1,4 @@
-# Exercise 2: observed communities
+# Observed communities
 
 In this exercise, we are going to investigate *ad hoc communities*: a group of people that do not know each other, but together form a sort of community.
 

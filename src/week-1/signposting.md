@@ -1,4 +1,4 @@
-# Exercise 5: signposting the future
+# Signposting the future
 
 A small exercise to let you think about your own artistic practice.
 

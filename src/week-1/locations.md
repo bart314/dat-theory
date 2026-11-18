@@ -1,4 +1,4 @@
-# Exercise 3: loaded locations
+# Loaded locations
 
 In this exercise, you are invited to look at *places* and the way story-telling can *change the meaning* of a place.
 

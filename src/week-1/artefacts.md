@@ -1,4 +1,4 @@
-# Exercise 1: the meaning of artefacts
+# The meaning of artefacts
 
 Everything we do has a relation to artefacts: the things we encounter in our daily life. In this exercise, we are going to investigate this relation.
 
