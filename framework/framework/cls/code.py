@@ -64,7 +64,10 @@ def create_page(template_source, page_source, parent_dir):
         page = f.read()
     
     with open(page_source, 'r') as md:
-        html = markdown.markdown(md.read())
+        html = markdown.markdown(
+            md.read(), 
+            extensions=['pymdownx.tabbed']
+        )
 
     soup = BeautifulSoup(html, "html.parser")
     title = soup.find("h1", recursive=False)

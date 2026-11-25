@@ -1,8 +1,8 @@
-# Chapter 2: The Medici
+# The Medici
 
 At the end of the Medieval Period, the dawn of Modern Times, we witness a rise of what has traditionally been called *normal people*: people that were neither nobility not clergy, but came to power on their own accord.
 
-## Introduction
+##  Introduction
 
 As a result of the big plague pandemic, more work needed to be done by less men, resulting in great developments in technology which in turn yielded greater agricultural harvests. This led to a whole new class of people with a lot of money and, by extension, more power.
 

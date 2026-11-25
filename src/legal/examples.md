@@ -1,4 +1,4 @@
-## DAT Minor -- Theory and Philosophy
+# DAT Minor -- Theory and Philosophy
 
 On this page we give some examples that students of previous editions have made as elaborations of the final assignment.
 

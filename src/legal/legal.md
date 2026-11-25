@@ -1,4 +1,5 @@
-## DAT Minor -- Theory and Philosophy
+# DAT Minor -- Theory and Philosophy
+
 Educational structure and legal issues
 
 ## Set up of the module
