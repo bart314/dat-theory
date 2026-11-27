@@ -7,7 +7,7 @@ During our discussion on Göbekli Tepe, we talked at quite some length about the
 
 1. Can you find a work from the times of the Italian Renaissance and compare this to a ritual or collective practice from earlier societies? What has changed and what has stayed the same?
 
-2. In the second video, we talked about the mechanical and liberal arts and the way that the Medici changed this perspective. Can you relate the works you have found to the statement of [Talon-Hugon](https://fr.wikipedia.org/wiki/Carole_Talon-Hugon) with which we ended this second video?
+2. In [the second video](de-deification.md), we talked about the mechanical and liberal arts and the way that the Medici changed this perspective. Can you relate the works you have found to the statement of [Talon-Hugon](https://fr.wikipedia.org/wiki/Carole_Talon-Hugon) with which we ended this second video?
 
 
 === "FR"
