@@ -1,4 +1,4 @@
-# Göbekli Tepe: Reading exercise
+# Göbekli Tepe
 
 Cave paintings like we find at Lascaux cannot be seen as 'art works' in the modern sense of the word. They are more comparable to *media*: utensils to come into contact with the spiritual world that lies behind the everyday physical one.
 
@@ -6,7 +6,7 @@ Cave paintings like we find at Lascaux cannot be seen as 'art works' in the mode
 ## Introduction
 Cave paintings like we find at Lascaux cannot be seen as 'art works' in the modern sense of the word. They are more comparable to *media*: utensils to come into contact with the spiritual world that lies behind the everyday physical one. The natural order of things was that this spiritual world was as much a part of the world as the physical: everything that happened had repercussions in both realms.
 
-[](../imgs/lascaux1.jpg){width="100%"}
+![The famous cave paintings at Lascaux](imgs/lascaux1.jpeg)
 
 ## Seperation from the natural order
 
@@ -18,7 +18,7 @@ Indicative of this diminution of man is that in all the known cave paintings, on
 > Cet homme, le seul figuré dans la grotte, est le personnage central d'une scène narrative. On ne connaît que trois autres scènes vraiment comparables dans tout l'art paléolithique [...]. La présence d'un animal blessé et offrant, d'un oiseau et deus possibles armes de chasse, ajoute encore à l'étrangeté de ce décor du fond du Puits. (Delluc 2008, 180f).
 
 
-![Homme Puit](../imgs/homme_puit.png)
+![Homme Puit](imgs/homme-puit.jpeg)
 
 One could view this image as a battle between nature and man, in which the last is destroyed by the first. An argument could be made that this is an indication that the other pictures are specifically *not* meant to indicate such a battle. Instead, they display the fundamental *unity* of man and nature and the reciprocity between the two that seems to be fundamental to man in his original surrounding.
 
@@ -30,7 +30,7 @@ Furter miniturization of these spears and the emergence of bows as a propelling 
 
 > The bow and arrow corresponded to an entirely new metaphysical relationship to nature. [They] overcame the constraints of speed, distance, and precision. Humans who mastered this technique came close to being natural gods by borrowing part of nature's power. (Otte 2009, 541)
 
-[The bow and arrow](../imgs/bow_arrow.png)
+![The bow and arrow](imgs/bow-arrow.jpeg)
 
 ## T-shaped pillars
 
@@ -38,7 +38,7 @@ We can see this change in metaphysics emphasized when we look at [Göbekli Tepe]
 
 In this period, man still roamed the earth as hunter-gatherers, even though first experiments with settlements started to emerge. But Göbekli Tepe is not a settlement: no livings have been found and it completely lacks any indication of habitation.
 
-![The location of Göbekli Tepe (from Schmidt, 2010)](../imgs/location_tepe.png)
+![The location of Göbekli Tepe (from Schmidt, 2010)](imgs/location-tepe.jpeg)
 
 The site is characterized by lots of so-called *T-shaped pillars*, each weighing around fifty tons. Those pillars are put in circles surrounding two other, even larger pillars -- around twenty of such open circles have thus far been discovered.
 
@@ -46,7 +46,7 @@ The pillars are clearly anthropomophic, displaying arms and hands with the T int
 
 >The animal reliefs are quite naturalistic and correspond to the fauna of the period. However, the animals depicted need not necessarily have played a special role in peoples' everyday lives -- as game, for example. They were rather part of a mythological world which we have already encountered in cave painting. The important thing is that fabulous or mythical creatures, such as centaurs or the sphinx, winged bulls or horses, do not yet occur in the iconography and therefore in the mythology of prehistoric times. (Schmidt 2010, 246)
 
-[T-shaped pillars](../imgs/t-shaped-pillar.png)
+![T-shaped pillars](imgs/t-shaped-pillar.jpeg)
 
 Just like in the cave paintings, we see a naturalistic display of the direct surroundings of the makers. The significant difference is, however, that in Lascaux we *only* see direct fauna, while here at Göbekli Tepe this direct fauna is centered around these impressive T-shaped anthropomophic pillars. Is it unlikely that these pillars are representatives of powers that are bigger than the direct immediate surroundings of the makers? Powers that are present *on a different level* – a level that is absent in Lascaux...?
 
@@ -58,7 +58,7 @@ Indicative for this line of thought is the fact that the caves at Lascaux were *
 
 In this vain, it has been stated that Lascaux is the manifestation of a *force*, while Göbekli Tepe is the manifestation of an *idea*.
 
-![An overview of the T-shaped pillars at Göbekli Tepe](../imgs/gobekli-tepe.png)
+![An overview of the T-shaped pillars at Göbekli Tepe](imgs/gobekli-tepe.jpeg)
 
 The builders of the T-shaped pillars were beginning to be cut loose from their direct surroundings and started to see truth at a level that was independent of it. Their metaphysics started to develop in a *vertical way*.
 

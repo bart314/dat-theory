@@ -1,4 +1,4 @@
-# The Medici: the makers of modern art
+# The Medici
 
 In 2008, the BBC aired [a nice and informative documentary](https://www.imdb.com/title/tt7449306/) about the Florentine family of The Medici: a family that gained their fortunes in the aftermath of the Plague pandemic and the changes in argriculture that partly a result of it.
 
