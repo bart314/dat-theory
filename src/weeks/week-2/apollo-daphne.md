@@ -4,7 +4,7 @@ In this exercise we are going to look at the difference between pre- and post-Re
 
 ## Apollo and Daphne
 
-Have a look at the image below. This is a depiction of the story of [Apollo and Daphne](https://en.wikipedia.org/wiki/Apollo_and_Daphne) (from [Ovidius Metamorphoses](https://en.wikipedia.org/wiki/Metamorphoses)). It was painted around 1475 by Piero del Pollaiuolo. Given its format and the quality of the materials used, this painting is supposed to be commissioned by a prominent and wealthy client, and recently this client has been identified as (probably) Lorenzo de\' Medici.
+Have a look at the image below. This is a depiction of the story of [Apollo and Daphne](https://en.wikipedia.org/wiki/Apollo_and_Daphne) (from [Ovidius Metamorphoses](https://en.wikipedia.org/wiki/Metamorphoses)). It was painted around 1475 by Piero del Pollaiuolo. Given its format and the quality of the materials used, this painting is supposed to be commissioned by a prominent and wealthy client, and recently this client has been identified as (probably) Lorenzo de' Medici.
 
 ![Apollo and Daphne by Piero del Pollaiuolo (photo: [wikipedia](https://en.wikipedia.org/wiki/Apollo_and_Daphne_(Pollaiuolo)))](../imgs/apollo-and-daphne-pollaiuolo.jpeg)
 

@@ -1,0 +1,28 @@
+titel: 'DAT Minor: Theory'
+weeks:
+  week1: 
+    titel: Göbekli Tepe
+    nav:
+      - practical: signposting
+      - reading: horizontal-vertical
+      - practical: locations
+      - practical: teamwork
+      - reading: gobekli-tepe
+      - reading: artefacts
+      - reading: communities
+  week2: 
+    titel: The Medici
+    nav:
+      - practical: wealth
+      - reading: medici
+      - practical: apollo-daphne
+      - practical: patronage
+      - reading: de-deification
+      - practical: ritual
+legal:
+  - legal
+  - examples
+
+extra:
+  - imgs
+  
