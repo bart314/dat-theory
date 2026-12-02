@@ -19,11 +19,22 @@ weeks:
       - practical: patronage
       - reading: de-deification
       - practical: ritual
+  week3:
+    titel: The Scientific Revolution
+    nav:
+      - practical: classification
+      - practical: different-descriptions
+      - reading: a-new-method
+      - practical: instructions
+      - reading: a-third-system
+      - practical: technology-as-worldview
+      - practical: summary
 legal:
   - legal
   - examples
 
 extra:
   - imgs
+  - files
   - weeks/week-1/imgs
   
