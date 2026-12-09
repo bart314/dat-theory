@@ -6,13 +6,21 @@ On this page we give some examples that students of previous editions have made 
 
 As stated in [the assessment criteria](legal.html#exploration), participans of this module are required to deliver an end-work in which one of the subjects is being investigated in a more thorough manner. On this page, by means of inspiration (and documentation) we provide some examples of elaborations that we have collected over the years.
 
+### Smaranda 
+Smaranda made a video on my thoughts on futurism, in comparison with a lot of very present struggles today. She wanted it to be a contrast between the world’s suffering and the futurist dream. I've used the rules of Marinetti’s futurist manifesto, layered with footage from the First World War and the modern world. The poem in the background is called [Boots](https://en.wikipedia.org/wiki/Boots_(poem)) by [Rudyyard Kipling](https://en.wikipedia.org/wiki/Rudyard_Kipling). 
+
+> With the acceleration of war, pollution and climate change, I cannot feel that the futurist thought is an idealist immature irresponsible dream at best, and a movement that propelled us to the worst atrocities present today, at worst.
+
+Her video can be [found on youtube](https://www.youtube.com/watch?v=a5hXNYj2Yac) (because of age-restrictions we cannot embed it here).
+
+
 ### Tuma Daoud
 
 Tuma made a nice painting in the style of [De Chiroco](https://en.wikipedia.org/wiki/Giorgio_de_Chirico) and his [metaphysical movement](https://en.wikipedia.org/wiki/Metaphysical_painting). He used this to give the transition from horizontal to vertical metaphysics a more visual interpretation.
 
 ![The birth of a difference](imgs/birth-of-difference.jpeg)
 
-Tuma also provided [an elaborate explanation](files/The-Birth-of-Difference.pdf) of his work.
+Tuma also provided [an elaborate explanation](../files/The-Birth-of-Difference.pdf) of his work.
 
 ### Ansel Lewis
 
@@ -30,7 +38,7 @@ Listening to this nice song, you can see how changes that took place hundreds of
 
 Following her presentation of Göbekli Tepe, Julia made a nice video about the origin of religions and their relation with churches, architecture and people. Apart from the video itself, she wrote [quite an elaborate explanation of the work](https://datminor.nl/media/does-god-exist.pdf).
 
-<div class="center">
+<div class="kaltura">
 <video controls="">
 <source src="https://datminor.nl/media/does-god-exist.mov">
 </video>

@@ -10,35 +10,19 @@ For every one of the six key-moments (or *subjects*, *themes*), study materials 
 
 ## No summaries
 
-The questions are meant as *invitations* for students to actually *engage* with the materials. They are meant to prepare you for our seminar on the subject. Answers that read like general summaries will not help you -- and will likely make participation difficult.
+The questions are meant as *invitations* for students to actually *engage* with the materials. They are meant to prepare you for our seminar on the subject. Answers that read like general summaries will not help you – and will likely make participation difficult.
 
 ## Structure of the seminars
 
-Each individual session actually consists of two parts. The [first part]{.underline} (taking up about ninety minutes) will be the actual seminar, with students being responsible for the contents (see below). During the [second part]{.underline}, the teacher will follow up on the discussion and provide some more examples and materials.
+The seminars will start off with going over the materials of that week. Questions will be asked about their contents and their relevance to the relation between art, design and technology on the one hand, and on the role they can play with regard to the big minor-project on the other. This is also the place to discuss clarifications of the materials offered.
 
-After the first, introductionary presentation, the six subjects will be divided between the students in such a way that at least two students are responsible for one subject. We will call these students the *introducers*.
+After that, we will go over the elaborations that students have made. Here we connect the theory with the artistic practice, hopefulle sharpening both at the same time.
 
-## The role of the introducers
-
-The task of the introducers is not to explicitely explain or summarize the materials at hand, but to activate the group's thinking. They are responsible for the creation of a situation in which the group works actively with the materials, form positions, and engages in a lively discussion.
-
-The introducers need to distill and discuss difficult or unclear passages or concepts from the text, asking the whole group to participate in their clarification. When everything in clear, they will invite the group to work on one or two key ideas from the materials, using whatever means necessary except a (powerpoint-)presentation.
-
-One can use any appropriate form for this invitation; examples include the following:
-
--   Ask participants to agree/disagree with a statement and justify their choice (positioning).
--   Ask participants to relate a concept to a concrete example of an artwork, some kind of media, or experience (application).
--   Present (read out loud, repeat) a short passage and ask: what is happening here (interpretation)?
-
-## No presentation
-
-The introducers are not asked to give a summary and / or overview of the materials, so they don't need a presentation (like a Powerpoint-presentation). A presentation like that induces passive hearing instead of active engagement. Of course, if you want to show particular artworks, you can use slides to do that.
+The second half of the seminars are meant to look at some examples (case studies) from the art and design history that are related to the subject at hand. Students are more than invited to come up with their own examples. At times, a practical exercise is also given in this part.
 
 ## Preperation of the seminars
 
 The sessions are *seminars*, not *lectures*. Participation presupposes preparation, so for every sessions all students are *required* to study the given materials and provide elaborations of the exercises *in time before the session* – an MS-teams assignment-point will be provided.
-
-These elaborations will be given extensive feedback, so that students can improve on this preperation over the course of the module. They are not *assessed*, but they do function as *admission tickets* to the seminars. Elaborations must be *personal*, *concretre*, and *delivered on time*.
 
 ## No elaboration: no access
 

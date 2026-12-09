@@ -4,7 +4,7 @@ In 1608, the Dutch spectacle-maker [Hans Lipperhey](https://en.wikipedia.org/wik
 
 ## Presentation
 
-We've made a small presentation about the Scientific Revolution, which you can find [here](../../files/4.new-method.pdf); this is the presentation including the presenter notes, so you can just read through it.
+We've made a small presentation about the Scientific Revolution, which you can find [here](../../files/new-method.pdf); this is the presentation including the presenter notes, so you can just read through it.
 
 For you convenience, I've also made a screen recording of this same presentation. You can look at that below.
 

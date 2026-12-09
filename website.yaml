@@ -29,6 +29,15 @@ weeks:
       - reading: a-third-system
       - practical: technology-as-worldview
       - practical: summary
+  week4:
+    titel: German Romanticism
+    nav:
+      - reading: poetry-philosophy
+      - reading: origins
+      - practical: origin-of-the-term
+      - practical: experience-a-place
+      - practical: writing
+
 legal:
   - legal
   - examples
@@ -36,6 +45,7 @@ legal:
 extra:
   - imgs
   - files
+  - legal/imgs/
   - weeks/week-1/imgs
   - weeks/week-3/imgs
   
