@@ -37,6 +37,17 @@ weeks:
       - practical: origin-of-the-term
       - practical: experience-a-place
       - practical: writing
+  week5:
+    titel: Walter Benjamin
+    nav:
+      - reading: benjamin
+      - reading: de-deification2
+      - practical: museum-feed
+      - practical: social-life
+      - practical: mechanical-reproduction
+      - practical: exhibition-of-self
+
+
 
 legal:
   - legal
@@ -48,4 +59,5 @@ extra:
   - legal/imgs/
   - weeks/week-1/imgs
   - weeks/week-3/imgs
+  - weeks/week-5/imgs
   
